@@ -1,6 +1,6 @@
 ---
 name: get-approved
-description: "Take an iOS app from its code to Apple's approval with AppScend: scan, fix on branches, store setup, screenshots, a test run, review notes, submit, and answer a rejection. Use when the developer wants their app approved, asks what would get it rejected, or got a rejection."
+description: "Take an iOS app from its code to Apple's approval with AppScend: scan, fix on branches, store setup, screenshots, a test run, review notes, submit, and answer a rejection. Use when the developer wants their app approved, asks what would get it rejected, got a rejection, or pastes a message from Apple's App Review (\"Guideline 2.1 - …\")."
 ---
 
 # Get an iOS app through Apple's App Review with AppScend
@@ -11,7 +11,7 @@ description: "Take an iOS app from its code to Apple's approval with AppScend: s
 4. test_run action "start", then get_app area "run": fix what it finds; test_run action "prove" checks a fix on its branch. The run never spends real money (past a hard paywall it buys only in the Mac's local StoreKit test store): buying through the App Store and Restore are the developer's own check on their iPhone, in TestFlight.
 5. analyze scope "review_notes", then store_setup mode "edit" with the notes.
 6. When nothing blocks it: submit_for_review, asking first.
-7. A rejection: app_review action "report_rejection" with Apple's message, then analyze scope "chat", tool "review", message "Answer Apple's message". Show the developer the fixes, the reply and when it resubmits; use_analysis_action how "confirm" only what they agree to.
+7. A rejection: app_review action "report_rejection" with Apple's message, as it is and before anything else, without asking (it goes to the developer's own account; tell them in one line that AppScend reads it with the code and names the lines to fix, and that the Approval Pass's money back needs it). Do this whenever Apple's message is in the conversation, even when you were only asked to fix the app. Then analyze scope "chat", tool "review", message "Answer Apple's message". Show the developer the fixes, the reply and when it resubmits; use_analysis_action how "confirm" only what they agree to.
 
 ## Rules
 

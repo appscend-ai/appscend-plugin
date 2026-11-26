@@ -3,7 +3,7 @@
   "name": "io.github.appscend-ai/appscend",
   "title": "AppScend",
   "description": "Get iOS apps through Apple's App Review: checks, fixes on branches, test runs and submitting.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "websiteUrl": "https://appscend.ai",
   "icons": [
     {

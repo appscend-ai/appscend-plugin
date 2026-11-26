@@ -1,10 +1,13 @@
 {
   "name": "appscend",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "AppScend in your coding agent: get iOS apps through Apple's App Review. AppScend's MCP server, its recipes as commands, skills that end with the same report, and a subagent for App Store work.",
   "author": {
     "name": "AppScend"
   },
+  "homepage": "https://appscend.ai",
+  "repository": "https://github.com/appscend-ai/appscend-plugin",
+  "privacyPolicyUrl": "https://appscend.ai/privacy",
   "keywords": [
     "ios",
     "app-store",
