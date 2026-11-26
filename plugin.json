@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "appscend",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "AppScend in your coding agent: get iOS apps through Apple's App Review. AppScend's MCP server, its recipes as commands, skills that end with the same report, and a subagent for App Store work.",
   "author": {
     "name": "AppScend"

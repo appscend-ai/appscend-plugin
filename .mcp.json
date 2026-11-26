@@ -2,7 +2,7 @@
   "mcpServers": {
     "appscend": {
       "type": "http",
-      "url": "https://api.appscend.ai/mcp"
+      "url": "https://api.appscend.ai/mcp/claude"
     }
   }
 }
