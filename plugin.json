@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "appscend",
-  "version": "0.3.2",
-  "description": "AppScend in your coding agent: get iOS apps through Apple's App Review. AppScend's MCP server, its recipes as commands, skills that end with the same report, and a subagent for App Store work.",
+  "version": "0.3.3",
+  "description": "Get your iOS app approved by Apple: find what App Review would reject, fix it with your coding agent, set up the App Store listing and submit. AppScend's MCP server, its commands and skills, and a subagent for App Store work.",
   "author": {
     "name": "AppScend"
   },
