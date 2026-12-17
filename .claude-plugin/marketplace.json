@@ -8,7 +8,7 @@
       "name": "appscend",
       "source": "./",
       "description": "Publish your iOS app: fix what Apple would reject, set up App Store Connect, submit. AppScend's MCP server, its commands and skills, and a subagent for App Store work.",
-      "version": "0.3.5"
+      "version": "0.3.6"
     }
   ]
 }
