@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.appscend-ai/appscend",
   "title": "AppScend",
-  "description": "Get iOS apps through Apple's App Review: checks, fixes on branches, test runs and submitting.",
-  "version": "0.3.4",
+  "description": "Publish your iOS app: fix what Apple would reject, set up App Store Connect, submit.",
+  "version": "0.3.5",
   "websiteUrl": "https://appscend.ai",
   "icons": [
     {

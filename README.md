@@ -1,6 +1,6 @@
 # AppScend for your coding agent
 
-AppScend gets iOS apps through Apple's App Review. This is its plugin for Claude Code, Codex and Cursor: AppScend's MCP server, its recipes as commands, skills that end with the same report, and a subagent for App Store work. Your agent works through AppScend's tools, and anything that reaches Apple, the App Store or money asks you first.
+AppScend publishes your iOS app and gets it approved: it finds what Apple would reject, your coding agent fixes it, and it sets up App Store Connect and submits. This is its plugin for Claude Code, Codex and Cursor: AppScend's MCP server, its recipes as commands, skills that end with the same report, and a subagent for App Store work. Your agent works through AppScend's tools, and anything that reaches Apple, the App Store or money asks you first.
 
 ## What your agent can do with it
 

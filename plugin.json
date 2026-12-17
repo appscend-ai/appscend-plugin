@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "appscend",
-  "version": "0.3.4",
-  "description": "Get your iOS app approved by Apple: find what App Review would reject, fix it with your coding agent, set up the App Store listing and submit. AppScend's MCP server, its commands and skills, and a subagent for App Store work.",
+  "version": "0.3.5",
+  "description": "Publish your iOS app: fix what Apple would reject, set up App Store Connect, submit. AppScend's MCP server, its commands and skills, and a subagent for App Store work.",
   "author": {
     "name": "AppScend"
   },
@@ -17,14 +17,14 @@
     "com.openai": {
       "interface": {
         "displayName": "AppScend",
-        "shortDescription": "Get iOS apps through Apple's App Review",
-        "longDescription": "AppScend's MCP server and skills in Codex: what would get your iOS app rejected, fixes on branches, the App Store Connect setup, test runs, review notes, submitting, and answering a rejection. Anything that reaches Apple or money asks you first.",
+        "shortDescription": "Publish your iOS app and get it approved",
+        "longDescription": "Publish your iOS app: what Apple would reject, ranked, with the guideline and the fix; App Store Connect setup (in-app purchases, subscriptions, screenshots, review notes); a test run in the Simulator; submitting and answering a rejection. Anything that publishes or spends asks you first.",
         "developerName": "AppScend",
         "category": "Developer Tools",
         "defaultPrompt": [
-          "What would get my iOS app rejected by App Review?",
-          "Take my app from its code to approved, step by step.",
-          "What should I do next on my app?"
+          "Will my app get rejected? Check it before I submit.",
+          "Apple rejected my app: Guideline 2.1 Information Needed. What do I do?",
+          "What should I do next to get my app approved?"
         ]
       }
     }
