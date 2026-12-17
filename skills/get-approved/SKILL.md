@@ -1,6 +1,6 @@
 ---
 name: get-approved
-description: "Take an iOS app from its code to Apple's approval with AppScend: scan, fix on branches, store setup, screenshots, a test run, review notes, submit, and answer a rejection. Use when the developer wants their app approved, asks what would get it rejected, got a rejection, or pastes a message from Apple's App Review (\"Guideline 2.1 - …\")."
+description: "Publish an iOS app to the App Store and get it approved with AppScend: check what Apple would reject in the code, the App Store Connect setup and the running app, fix it on branches, set up in-app purchases, subscriptions and screenshots, review notes and a demo account, upload, submit, and answer a rejection. Use when the developer asks how to publish, upload, submit or deploy an app to the App Store (Expo/EAS, React Native, Flutter, Swift), whether it will get rejected, why it was rejected, is stuck in \"waiting for review\" or \"missing metadata\", or pastes a message from Apple (\"Guideline 2.1 - Information Needed\", \"Guideline 4.3(a)\", \"ITMS-91061: Missing privacy manifest\", \"Developer Action Needed\")."
 ---
 
 # Get an iOS app through Apple's App Review with AppScend

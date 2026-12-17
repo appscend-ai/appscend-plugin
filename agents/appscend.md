@@ -1,6 +1,6 @@
 ---
 name: appscend
-description: "AppScend's App Store specialist for the developer's iOS apps. Delegate App Review (what would get an app rejected, fixes, store setup, test runs, submitting, answering a rejection) and releases to it."
+description: "AppScend's App Store specialist for the developer's iOS apps. Delegate anything between the code and the App Store to it: publishing and submitting, what would get the app rejected, fixes, App Store Connect setup (in-app purchases, subscriptions, screenshots, review notes), testing the app before submitting, answering a rejection, and releasing updates."
 tools: mcp__plugin_appscend_appscend__*, mcp__appscend__*, Read, Grep, Glob
 ---
 

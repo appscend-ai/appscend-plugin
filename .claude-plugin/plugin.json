@@ -1,8 +1,8 @@
 {
   "name": "appscend",
   "displayName": "AppScend",
-  "version": "0.3.6",
-  "description": "Publish your iOS app: fix what Apple would reject, set up App Store Connect, submit. AppScend's MCP server, its commands and skills, and a subagent for App Store work.",
+  "version": "0.3.7",
+  "description": "Publish your iOS app to the App Store and get it approved. Use it when you're about to submit, got rejected, are stuck in App Store Connect, or need in-app purchases, subscriptions or screenshots. AppScend checks your code, your App Store Connect setup and the running app for what Apple would reject, has your coding agent fix each problem on its own branch, uploads, submits and answers rejections. Works with Expo, React Native, Flutter and Swift apps. Includes AppScend's MCP server, commands, skills and an App Store subagent.",
   "author": {
     "name": "AppScend"
   },
@@ -15,8 +15,22 @@
   "keywords": [
     "ios",
     "app-store",
+    "publish-app",
+    "submit-app",
     "app-review",
+    "app-store-rejection",
+    "app-store-connect",
+    "in-app-purchases",
+    "subscriptions",
+    "revenuecat",
+    "paywall",
     "testflight",
+    "privacy-manifest",
+    "app-store-screenshots",
+    "expo",
+    "react-native",
+    "flutter",
+    "swiftui",
     "mcp"
   ],
   "license": "MIT"

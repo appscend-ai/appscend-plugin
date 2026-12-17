@@ -1,6 +1,6 @@
 ---
 name: release
-description: "Prepare an iOS app's next version with AppScend: check it, test it, write What's New and the review notes, choose how it goes live, submit it, and watch the release. Use when the developer is about to ship an update."
+description: "Ship an iOS app update with AppScend: check the new version for what Apple would reject, test it, read TestFlight feedback, write What's New and the review notes, upload and submit, choose how it goes live, and watch the release. Use when the developer is about to release an update, bump the version, upload a new build or submit a new version."
 ---
 
 # Prepare and ship a new version with AppScend
